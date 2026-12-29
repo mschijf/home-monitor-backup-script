@@ -23,3 +23,5 @@
 # m h  dom mon dow   command
 
 @reboot sleep 30 && /home/martinschijf/repository/repository-run-scripts/run.sh ms home-monitor
+
+0 3 * * * /home/martinschijf/home-monitor-backup-script/backup-grafana.sh
